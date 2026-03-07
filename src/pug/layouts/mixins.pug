@@ -1,0 +1,23 @@
+mixin header(dark, otherColorHeader)
+    // header
+    header(class="fixed top-0 left-0 right-0 z-20 border-b " + (otherColorHeader ? (otherColorHeader + " border-greyscale-200/60") : (dark ? "bg-secondary-300 border-white/[.09]" : "bg-white border-greyscale-200/60")))
+        <div class="container-md flex items-center h-22 md:h-18">
+            <a class="shrink-0 w-26 mr-12 lg:mr-auto" href="index.html">
+                img(class="w-full" src=require(`Images/${dark ? "logo-light.svg" : "logo-dark.svg"}`) alt="")
+            </a>
+            div(class="header-wrap flex items-center grow lg:fixed lg:top-0 lg:right-0 lg:bottom-0 lg:z-10 lg:w-80 lg:flex-col lg:items-stretch lg:py-20 lg:px-8 lg:pb-8 lg:transition-transform lg:translate-x-full " + (dark ? "lg:bg-secondary-300" : "lg:bg-greyscale-0"))
+                <nav class="flex items-center space-x-4 lg:flex-col lg:items-stretch lg:space-x-0 lg:space-y-8">
+                    a(class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl " + (dark ? "text-greyscale-0 hover:text-primary-300" : "text-greyscale-900 hover:text-primary-100") href="features.html") Features
+                    a(class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl " + (dark ? "text-greyscale-0 hover:text-primary-300" : "text-greyscale-900 hover:text-primary-100") href="solutions.html") Solutions
+                    a(class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl " + (dark ? "text-greyscale-0 hover:text-primary-300" : "text-greyscale-900 hover:text-primary-100") href="customers.html") Customers
+                    a(class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl " + (dark ? "text-greyscale-0 hover:text-primary-300" : "text-greyscale-900 hover:text-primary-100") href="integrations.html") Resources
+                    a(class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl " + (dark ? "text-greyscale-0 hover:text-primary-300" : "text-greyscale-900 hover:text-primary-100") href="pricing.html") Pricing
+                </nav>
+                <div class="flex items-center ml-auto space-x-3 lg:mt-auto lg:ml-0">
+                    a(class="btn-secondary bg-transparent btn-sm " + (dark ? "text-greyscale-0 hover:border-primary-300 hover:bg-primary-300 hover:text-greyscale-900" : "") href="sign-in.html") Sign In
+                    a(class="btn-primary btn-sm" href="sign-up.html") Open an Account
+                </div>
+            button(class="header-burger hidden relative z-20 flex-col justify-center items-start w-6 h-6 tap-highlight-color before:w-5 before:h-0.5 before:rounded-full before:transition-all after:w-5 after:h-0.5 after:rounded-full after:transition-all lg:flex " + (dark ? "before:bg-greyscale-0 after:bg-greyscale-0" : "before:bg-greyscale-900 after:bg-greyscale-900"))
+                span(class="w-5 h-0.5 my-1 rounded-full transition-all " + (dark ? "bg-greyscale-0" : "bg-greyscale-900"))
+        </div>
+        <div class="header-overlay hidden fixed inset-0 z-5 bg-greyscale-900/90 lg:block lg:invisible lg:opacity-0 lg:transition-all"></div>

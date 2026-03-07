@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .header-burger.active {
+    @apply before:rotate-45 before:translate-y-[0.37rem] after:-rotate-45 after:-translate-y-[0.37rem];
+  }
+  .header-burger.active span {
+    @apply w-0 opacity-0;
+  }
+  .header-wrap.active {
+    @apply lg:!translate-x-0;
+  }
+  .header-overlay.active {
+    @apply lg:!visible lg:!opacity-100;
+  }
+
+  .accord-head svg {
+    @apply transition-transform;
+  }
+  .accord-item.active .accord-head svg {
+    @apply rotate-180;
+  }
+  .accord-content {
+    @apply max-h-0 overflow-hidden duration-500 ease-in-out;
+  }
+
+  .faq-button.active {
+    @apply bg-greyscale-0 !border-greyscale-100 text-greyscale-900;
+  }
+  .faq-body {
+    @apply hidden;
+  }
+
+  .blog-button.active {
+    @apply bg-secondary-300 !text-primary-300;
+  }
+
+  .docs-button.active {
+    @apply bg-primary-25 !text-secondary-300;
+  }
+
+  .splide-login .splide__pagination {
+    @apply relative bottom-auto mt-6;
+  }
+  .splide-login .splide__pagination__page {
+    @apply transition-opacity;
+  }
+  .splide-login .splide__pagination__page.is-active {
+    @apply scale-100 opacity-100;
+  }
+
+  .content h5 {
+    @apply text-h5;
+  }
+  .content h6 {
+    @apply text-h6;
+  }
+  .content h5:not(:first-child) {
+    @apply mt-12 md:mt-8;
+  }
+  .content ul {
+    @apply space-y-3;
+  }
+  .content ul li {
+    @apply relative pl-5 text-xl text-greyscale-400 before:absolute before:top-2.5 before:left-0 before:w-2 before:h-2 before:rounded-full before:bg-greyscale-300;
+  }
+  .content p {
+    @apply text-xl text-greyscale-400;
+  }
+  .content figure {
+    @apply border border-greyscale-100;
+  }
+  .content figure:not(:first-child) {
+    @apply mt-12 md:mt-8;
+  }
+  .content figure:not(:last-child) {
+    @apply mb-12 md:mb-8;
+  }
+  .content h5:not(:last-child),
+  .content h6:not(:last-child),
+  .content ul:not(:last-child),
+  .content p:not(:last-child) {
+    @apply mb-5;
+  }
+}

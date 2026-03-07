@@ -1,0 +1,112 @@
+extends ../layouts/layout
+block content
+    +header(false, "bg-greyscale-25")
+    <div class="relative flex flex-col min-h-screen overflow-hidden">
+        <div class="relative z-2 flex flex-col grow">
+            // hero
+            <div class="relative pt-22 md:pt-18 bg-greyscale-25">
+                <div class="relative z-2">
+                    <div class="section text-center">
+                        <div class="container">
+                            <div class="label mb-4">
+                                img(class="w-4.5 h-4.5 mr-2" src=require('Images/grid.svg') alt="")
+                                <span>Integrations</span>
+                            </div>
+                            <div class="max-w-[53.5rem] mx-auto mb-4 text-h1 xl:max-w-[40rem] xl:text-h2 md:text-h3">Integration Tools You Need to Grow Business</div>
+                            <div class="max-w-[43.125rem] mx-auto mb-10 text-greyscale-400 md:mb-8">Scelerisque maecenas vulputate arcu habitasse lacinia. Fringilla et duis nulla leo fames volutpat. Faucibus quis phasellus mi sem fermentum pellentesque.</div>
+                            <div class="flex justify-center space-x-4 md:block md:space-x-0 md:space-y-4">
+                                <a class="btn-primary min-w-[10.6rem] px-5 md:min-w-full" href="sign-up.html">Open an Account</a>
+                                <a class="btn-secondary min-w-[10.6rem] bg-greyscale-25 px-5 md:min-w-full" href="contact-us.html">Contact Sales</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+                </div>
+            </div>
+            // companies
+            <div class="section">
+                <div class="container">
+                    <div class="flex flex-wrap -mt-8 -mx-4 xl:-mt-6 xl:-mx-3 md:mx-0">
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/mailchimp.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Mailchimp</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/covert-kit.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">CovertKit</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/zapier.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Zapier</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/air-dev.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">AirDev</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/booking-autopilot.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Booking Autopilot</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/amazon-web-service.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Amazon Web Service</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/dropbox.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Dropbox</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/intercomm.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Intercomm</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="w-[calc(33.333%-2rem)] mt-8 mx-4 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2 xl:w-[calc(33.333%-1.5rem)] xl:mt-6 xl:mx-3 lg:w-[calc(50%-1.5rem)] md:w-full md:mx-0">
+                            <div class="w-12 h-12 mb-6 rounded-full shadow-[0_0.125rem_0.25rem_0_rgba(13,13,18,0.12)]">
+                                img(class="w-full h-full rounded-full object-cover" src=require('Images/google.png') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Google</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            include ../includes/join
+            include ../includes/footer
+        </div>
+        <div class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        </div>
+    </div>

@@ -1,0 +1,154 @@
+extends ../layouts/layout
+block content
+    +header(true)
+    <div class="relative flex flex-col min-h-screen overflow-hidden">
+        <div class="relative z-2 flex flex-col grow">
+            // hero
+            <div class="relative pt-22 bg-secondary-300 text-greyscale-0 md:pt-18">
+                <div class="relative z-2">
+                    <div class="py-22 md:pt-12 md:pb-6">
+                        <div class="container">
+                            <div class="flex items-center mb-22 lg:block md:mb-6">
+                                <div class="grow pr-10 xl:pr-6 lg:mb-12 lg:pr-0 md:mb-8">
+                                    <div class="label bg-white/[0.08] text-greyscale-100 mb-4">SaaS Solution</div>
+                                    <div class="max-w-[30.625rem] mb-4 text-h1 xl:text-h2 lg:max-w-full md:text-h3">SaaS Solution for Customer Experience</div>
+                                    <div class="mb-10 text-white/70 md:text-lg">Keep your business account and all your finance needs safely organized under one roof. Manage money quickly, easily & efficiently. Whether you’re alone or leading a team.</div>
+                                    <div class="flex space-x-4 lg:block md:space-x-0 md:space-y-4">
+                                        <a class="btn-primary min-w-[10.6rem] px-5 md:min-w-full" href="sign-up.html">Open an Account</a>
+                                        <a class="btn-secondary min-w-[10.6rem] px-5 md:min-w-full" href="contact-us.html">Contact Sales</a>
+                                    </div>
+                                </div>
+                                <div class="relative shrink-0 w-[49.48%] border border-white/[.15] shadow-1 xl:w-[52%] lg:w-full md:pr-5">
+                                    img(class="w-full" src=require('Images/screenshot-2.jpg') alt="")
+                                    <div class="absolute top-[9%] -right-[10.45%] w-[73.17%] border border-greyscale-100 shadow-[-0.625rem_1.25rem_5rem_0_rgba(10,10,10,0.20)] 2xl:-right-[4%] md:top-[7%] md:right-0">
+                                        img(class="w-full" src=require('Images/screenshot-3.jpg') alt="")
+                                    </div>
+                                </div>
+                            </div>
+                            // companies
+                            <div class="flex items-start py-6 lg:block">
+                                <div class="max-w-[11.9rem] mr-28 text-base font-medium text-white/70 xl:mr-16 lg:max-w-full lg:mb-8 lg:mr-0 lg:text-center md:max-w-[11.9rem] md:mx-auto md:mb-0">Trusted by thousand companies in the world</div>
+                                <div class="flex flex-wrap justify-between grow pt-0.5 lg:pt-0">
+                                    <div class="md:w-1/2 md:mt-6 md:flex md:justify-center">
+                                        img(class="w-auto h-10 md:h-8" src=require('Images/mailchimp.svg') alt="")
+                                    </div>
+                                    <div class="md:w-1/2 md:mt-6 md:flex md:justify-center">
+                                        img(class="w-auto h-10 md:h-8" src=require('Images/airtable.svg') alt="")
+                                    </div>
+                                    <div class="md:w-1/2 md:mt-6 md:flex md:justify-center">
+                                        img(class="w-auto h-10 md:h-8" src=require('Images/gumroad.svg') alt="")
+                                    </div>
+                                    <div class="md:w-1/2 md:mt-6 md:flex md:justify-center">
+                                        img(class="w-auto h-10 md:h-8" src=require('Images/notion.svg') alt="")
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider-light"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider-light"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider-light"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider-light"></div>
+                    <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider-light"></div>
+                </div>
+            </div>
+            // revenue
+            <div class="pt-30 pb-22 xl:pt-24 xl:pb-20 md:py-12">
+                <div class="container">
+                    <div class="flex items-center -mx-20 mb-14 xl:-mx-10 lg:flex-col-reverse lg:items-stretch lg:mx-0 md:mb-8">
+                        <div class="w-[calc(50%-5rem)] mx-20 bg-greyscale-25 border border-greyscale-100 xl:w-[calc(50%-2.5rem)] xl:mx-10 lg:w-full lg:mx-0">
+                            img(class="w-full" src=require('Images/revenue-pic.png') alt="")
+                        </div>
+                        <div class="w-[calc(50%-5rem)] mx-20 xl:w-[calc(50%-2.5rem)] xl:mx-10 lg:w-full lg:mx-0 lg:mb-10 md:mb-8">
+                            <div class="stage">Capture More Revenue</div>
+                            <div class="mb-4 text-h2 xl:text-h3 md:text-h4">Support All Billing Models Easily</div>
+                            <div class="mb-12 text-greyscale-400 lg:mb-8 md:mb-6">Nunc in tortor lectus quis sagittis quisque. Eget eget mattis senectus risus faucibus ultrices sem tellus etiam. Consectetur dictum viverra sit ultrices at eros neque.</div>
+                            <a class="btn-primary pr-5.5 md:w-full" href="pricing.html">
+                                <span>Learn More</span>
+                                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                    <path d="M12.795 4.905l6.3 6.3.017.017.052.058-.069-.075c.036.036.069.074.1.114l.04.055.03.047.032.057.026.052.023.053a1.13 1.13 0 0 1 0 .835l-.023.052-.026.052-.033.058-.029.046-.04.056-.03.038-.052.058-.017.017-6.3 6.3c-.439.439-1.152.439-1.591 0s-.439-1.152 0-1.591l4.377-4.38H5.7c-.621 0-1.125-.504-1.125-1.125s.504-1.125 1.125-1.125h9.884l-4.379-4.38c-.399-.399-.436-1.024-.109-1.465l.109-.126c.439-.439 1.152-.439 1.591 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex space-x-8 lg:block lg:space-x-0 lg:space-y-8 md:space-y-6">
+                        <div class="flex-1 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2">
+                            <div class="flex justify-center items-center w-12 h-12 mb-6 rounded-full bg-secondary-0">
+                                img(class="w-6" src=require('Images/wallet.svg') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Accepting Payment</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="flex-1 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2">
+                            <div class="flex justify-center items-center w-12 h-12 mb-6 rounded-full bg-secondary-0">
+                                img(class="w-6" src=require('Images/coins-stacked.svg') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Support Any Pricing</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                        <div class="flex-1 p-6 bg-greyscale-0 border border-greyscale-100 shadow-2">
+                            <div class="flex justify-center items-center w-12 h-12 mb-6 rounded-full bg-secondary-0">
+                                img(class="w-6" src=require('Images/trophy.svg') alt="")
+                            </div>
+                            <div class="mb-3 text-h6">Custom Pricing</div>
+                            <div class="text-greyscale-400">Test your product idea by launching payments with little to no code.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            // saving
+            <div class="section xl:py-20 md:py-12">
+                <div class="container">
+                    <div class="mb-16 xl:mb-12 md:mb-8">
+                        <div class="stage">Reduce Engineering Effort</div>
+                        <div class="mb-4 text-h2 xl:text-h3 md:text-h4">Save Time and Resources</div>
+                        <div class="max-w-[46.6rem] text-greyscale-400">Stop compromising between billing needs and engineering bandwidth. With Finto’s prebuilt interfaces and billing components</div>
+                    </div>
+                    <div class="flex space-x-6 lg:block lg:space-x-0 lg:space-y-8 md:space-y-6">
+                        <div class="flex flex-col flex-1 p-4 bg-greyscale-0 border border-greyscale-100 shadow-2">
+                            <div class="flex flex-col items-start grow mb-5 p-2">
+                                <div class="mb-3 text-h6">Get Paid More Quickly with Prebuilt Invoices</div>
+                                <div class="mb-5 text-lg text-greyscale-400">Dictumst tristique proin mauris mattis. Dui in id in arcu viverra condimentum posuere. Sit etiam diam duis</div>
+                                <a class="btn-primary btn-sm mt-auto pl-5 pr-3" href="pricing.html">
+                                    <span>Learn More</span>
+                                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path d="M12.795 4.905l6.3 6.3.017.017.052.058-.069-.075c.036.036.069.074.1.114l.04.055.03.047.032.057.026.052.023.053a1.13 1.13 0 0 1 0 .835l-.023.052-.026.052-.033.058-.029.046-.04.056-.03.038-.052.058-.017.017-6.3 6.3c-.439.439-1.152.439-1.591 0s-.439-1.152 0-1.591l4.377-4.38H5.7c-.621 0-1.125-.504-1.125-1.125s.504-1.125 1.125-1.125h9.884l-4.379-4.38c-.399-.399-.436-1.024-.109-1.465l.109-.126c.439-.439 1.152-.439 1.591 0z" />
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="p-11 pb-0 bg-greyscale-25 border border-greyscale-100">
+                                img(class="w-full" src=require('Images/saving-pic-1.jpg') alt="")
+                            </div>
+                        </div>
+                        <div class="flex flex-col flex-1 p-4 bg-greyscale-0 border border-greyscale-100 shadow-2">
+                            <div class="flex flex-col items-start grow mb-5 p-2">
+                                <div class="mb-3 text-h6">Launch a Customer Portal in Minutes</div>
+                                <div class="mb-5 text-lg text-greyscale-400">Dictumst tristique proin mauris mattis. Dui in id in arcu viverra condimentum posuere. Sit etiam diam duis</div>
+                                <a class="btn-primary btn-sm mt-auto pl-5 pr-3" href="pricing.html">
+                                    <span>Learn More</span>
+                                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path d="M12.795 4.905l6.3 6.3.017.017.052.058-.069-.075c.036.036.069.074.1.114l.04.055.03.047.032.057.026.052.023.053a1.13 1.13 0 0 1 0 .835l-.023.052-.026.052-.033.058-.029.046-.04.056-.03.038-.052.058-.017.017-6.3 6.3c-.439.439-1.152.439-1.591 0s-.439-1.152 0-1.591l4.377-4.38H5.7c-.621 0-1.125-.504-1.125-1.125s.504-1.125 1.125-1.125h9.884l-4.379-4.38c-.399-.399-.436-1.024-.109-1.465l.109-.126c.439-.439 1.152-.439 1.591 0z" />
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="p-11 pb-0 bg-greyscale-25 border border-greyscale-100">
+                                img(class="w-full" src=require('Images/saving-pic-2.jpg') alt="")
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            include ../includes/reviews
+            include ../includes/join
+            include ../includes/footer
+        </div>
+        <div class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        </div>
+    </div>

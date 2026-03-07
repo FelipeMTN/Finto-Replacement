@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Finto</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="mask-icon" href="img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff"><!-- Description no longer than 155 characters -->
+    <meta name="description" content="Finto - Finance Website Coded Template" />
+    <!-- Product Name -->
+    <meta name="product-name" content="Finto - Finance Website Coded Template" />
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@ui8" />
+    <meta name="twitter:title" content="Finto - Finance Website Coded Template" />
+    <meta name="twitter:description" content="Premium Finance Website Template" />
+    <meta name="twitter:creator" content="@ui8" />
+    <!-- Twitter Summary card images must be at least 120x120px -->
+    <meta name="twitter:image" content="https://ui8-finto-html-698394efb3c9.herokuapp.com/img/twitter-card.png" />
+    <!-- Open Graph data for Facebook -->
+    <meta property="og:title" content="Finto - Finance Website Coded Template" />
+    <meta property="og:type" content="Article" />
+    <meta property="og:url" content="https://ui8.net/unpixel/products/finto---finance-website-coded-template" />
+    <meta property="og:image" content="https://ui8-finto-html-698394efb3c9.herokuapp.com/img/fb-og-image.png" />
+    <meta property="og:description" content="Premium Finance Website Template" />
+    <meta property="og:site_name" content="Finto - Finance Website Coded Template" />
+    <meta property="fb:admins" content="132951670226590" />
+    <!-- Open Graph data for LinkedIn -->
+    <meta property="og:title" content="Finto - Finance Website Coded Template" />
+    <meta property="og:url" content="https://ui8.net/unpixel/products/finto---finance-website-coded-template" />
+    <meta property="og:image" content="https://ui8-finto-html-698394efb3c9.herokuapp.com/img/linkedin-og-image.png" />
+    <meta property="og:description" content="Premium Finance Website Template" />
+    <!-- Open Graph data for Pinterest -->
+    <meta property="og:title" content="Finto - Finance Website Coded Template" />
+    <meta property="og:url" content="https://ui8.net/unpixel/products/finto---finance-website-coded-template" />
+    <meta property="og:image" content="https://ui8-finto-html-698394efb3c9.herokuapp.com/img/pinterest-og-image.png" />
+    <meta property="og:description" content="Premium Finance Website Template" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;display=swap"
+      rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+    <script>
+      let viewportmeta = document.querySelector('meta[name="viewport"]');
+      if (viewportmeta) {
+        if (screen.width < 375) {
+          let newScale = screen.width / 375;
+          viewportmeta.content = 'width=375, minimum-scale=' + newScale +
+            ', maximum-scale=1.0, user-scalable=no, initial-scale=' + newScale + '';
+        } else {
+          viewportmeta.content = 'width=device-width, maximum-scale=1.0, initial-scale=1.0';
+        }
+      }
+    </script>
+  </head>
+  <body><!-- header-->
+    <header class="fixed top-0 left-0 right-0 z-20 border-b bg-greyscale-25 border-greyscale-200/60">
+      <div class="container-md flex items-center h-22 md:h-18">
+        <a class="shrink-0 w-26 mr-12 lg:mr-auto" href="index.html"><img class="w-full" src="img/logo-dark.svg"
+            alt=""></a>
+        <div
+          class="header-wrap flex items-center grow lg:fixed lg:top-0 lg:right-0 lg:bottom-0 lg:z-10 lg:w-80 lg:flex-col lg:items-stretch lg:py-20 lg:px-8 lg:pb-8 lg:transition-transform lg:translate-x-full lg:bg-greyscale-0">
+          <nav class="flex items-center space-x-4 lg:flex-col lg:items-stretch lg:space-x-0 lg:space-y-8"><a
+              class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl text-greyscale-900 hover:text-primary-100"
+              href="features.html">Features</a><a
+              class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl text-greyscale-900 hover:text-primary-100"
+              href="solutions.html">Solutions</a><a
+              class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl text-greyscale-900 hover:text-primary-100"
+              href="customers.html">Customers</a><a
+              class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl text-greyscale-900 hover:text-primary-100"
+              href="integrations.html">Resources</a><a
+              class="px-2.5 py-1 text-base font-medium transition-colors lg:text-xl text-greyscale-900 hover:text-primary-100"
+              href="pricing.html">Pricing</a></nav>
+          <div class="flex items-center ml-auto space-x-3 lg:mt-auto lg:ml-0"><a
+              class="btn-secondary bg-transparent btn-sm " href="sign-in.html">Sign In</a><a class="btn-primary btn-sm"
+              href="sign-up.html">Open an Account</a></div>
+        </div><button
+          class="header-burger hidden relative z-20 flex-col justify-center items-start w-6 h-6 tap-highlight-color before:w-5 before:h-0.5 before:rounded-full before:transition-all after:w-5 after:h-0.5 after:rounded-full after:transition-all lg:flex before:bg-greyscale-900 after:bg-greyscale-900"><span
+            class="w-5 h-0.5 my-1 rounded-full transition-all bg-greyscale-900"></span></button>
+      </div>
+      <div
+        class="header-overlay hidden fixed inset-0 z-5 bg-greyscale-900/90 lg:block lg:invisible lg:opacity-0 lg:transition-all">
+      </div>
+    </header>
+    <div class="relative flex flex-col min-h-screen overflow-hidden">
+      <div class="relative z-2 flex flex-col grow"><!-- hero-->
+        <div class="relative  pt-22 bg-greyscale-25 md:pt-18">
+          <div class="relative z-2">
+            <div class="pt-16 pb-24 md:py-12">
+              <div class="container max-w-[61.5rem]">
+                <div class="text-center">
+                  <div class="mb-4 label label-sm">License and Notes</div>
+                  <div class="mb-4 text-h2 md:text-h4">Privacy Policy</div>
+                  <div class="text-lg text-greyscale-400">Last Updated: <span
+                      class="font-semibold text-greyscale-900">October 31, 2023</span></div>
+                </div>
+                <div class="content mt-16 pt-16 border-t border-greyscale-200 lg:mt-12 lg:pt-12 md:mt-8 md:pt-8">
+                  <p>Your privacy is important to us. It is Finto’s policy to respect your privacy and comply with any
+                    applicable law and regulation regarding any personal information we may collect about you, including
+                    across our website, www.finto.com, and other sites we own and operate.</p>
+                  <p>Personal information is any information about you which can be used to identify you. This includes
+                    information about you as a person (such as name, address, and date of birth), your devices, payment
+                    details, and even information about how you use a website or online service.</p>
+                  <p>In the event our site contains links to third-party sites and services, please be aware that those
+                    sites and services have their own privacy policies. After following a link to any third-party
+                    content, you should read their posted privacy policy information about how they collect and use
+                    personal information. This Privacy Policy does not apply to any of your activities after you leave
+                    our site.</p>
+                  <p>This policy is effective as of 31 October 2023.</p>
+                  <h5>Information We Collect</h5>
+                  <p>Information we collect falls into one of two categories: “voluntarily provided” information and
+                    “automatically collected” information. “Voluntarily provided” information refers to any information
+                    you knowingly and actively provide us when using or participating in any of our services and
+                    promotions.</p>
+                  <p>“Automatically collected” information refers to any information automatically sent by your devices
+                    in the course of accessing our products and services.</p>
+                  <h5>Log Data</h5>
+                  <p>When you visit our website, our servers may automatically log the standard data provided by your
+                    web browser. It may include your device’s Internet Protocol (IP) address, your browser type and
+                    version, the pages you visit, the time and date of your visit, the time spent on each page, and
+                    other details about your visit.</p>
+                  <p>Additionally, if you encounter certain errors while using the site, we may automatically collect
+                    data about the error and the circumstances surrounding its occurrence. This data may include
+                    technical details about your device, what you were trying to do when the error happened, and other
+                    technical information relating to the problem. You may or may not receive notice of such errors,
+                    even in the moment they occur, that they have occurred, or what the nature of the error is.</p>
+                  <p>Please be aware that while this information may not be personally identifying by itself, it may be
+                    possible to combine it with other data to personally identify individual persons.</p>
+                  <h5>Device Data</h5>
+                  <p>When you visit our website or interact with our services, we may automatically collect data about
+                    your device, such as:</p>
+                  <ul>
+                    <li>Device Type</li>
+                    <li>Operating System</li>
+                    <li>Unique device identifiers</li>
+                  </ul>
+                  <p>Data we collect can depend on the individual settings of your device and software. We recommend
+                    checking the policies of your device manufacturer or software provider to learn what information
+                    they make available to us.</p>
+                  <h5>Personal Information</h5>
+                  <p>We may ask for personal information — for example, when you submit content to us or when you
+                    contact us — which may include one or more of the following:</p>
+                  <ul>
+                    <li>Name</li>
+                    <li>Email</li>
+                  </ul>
+                  <h5>User-Generated Content</h5>
+                  <p>We consider “user-generated content” to be materials (text, image and/or video content) voluntarily
+                    supplied to us by our users for the purpose of publication on our website or re-publishing on our
+                    social media channels. All user-generated content is associated with the account or email address
+                    used to submit the materials.</p>
+                  <p>Please be aware that any content you submit for the purpose of publication will be public after
+                    posting (and subsequent review or vetting process). Once published, it may be accessible to third
+                    parties not covered under this privacy policy.</p>
+                  <h5>User-Generated Content</h5>
+                  <p>We consider “user-generated content” to be materials (text, image and/or video content) voluntarily
+                    supplied to us by our users for the purpose of publication on our website or re-publishing on our
+                    social media channels. All user-generated content is associated with the account or email address
+                    used to submit the materials.</p>
+                  <p>Please be aware that any content you submit for the purpose of publication will be public after
+                    posting (and subsequent review or vetting process). Once published, it may be accessible to third
+                    parties not covered under this privacy policy.</p>
+                  <h5>Legitimate Reasons for Processing Your Personal Information</h5>
+                  <p>We only collect and use your personal information when we have a legitimate reason for doing so. In
+                    which instance, we only collect personal information that is reasonably necessary to provide our
+                    services to you.</p>
+                  <h5>Collection and Use of Information</h5>
+                  <p>We may collect personal information from you when you do any of the following on our website:</p>
+                  <ul>
+                    <li>Register for an account</li>
+                    <li>Sign up to receive updates from us via email or social media channels</li>
+                    <li>Use a mobile device or web browser to access our content</li>
+                    <li>Contact us via email, social media, or on any similar technologies</li>
+                    <li>When you mention us on social media</li>
+                  </ul>
+                  <p>We may collect, hold, use, and disclose information for the following purposes, and personal
+                    information will not be further processed in a manner that is incompatible with these purposes:</p>
+                  <ul>
+                    <li>to provide you with our platform’s core features and services</li>
+                    <li>to enable you to customize or personalize your experience of our website</li>
+                    <li>to deliver products and/or services to you</li>
+                    <li>to contact and communicate with you</li>
+                    <li>to enable you to access and use our website, associated applications, and associated social
+                      media platforms</li>
+                    <li>to comply with our legal obligations and resolve any disputes that we may have</li>
+                    <li>for security and fraud prevention, and to ensure that our sites and apps are safe, secure, and
+                      used in line with our terms of use</li>
+                  </ul>
+                  <p>We may combine voluntarily provided and automatically collected personal information with general
+                    information or research data we receive from other trusted sources. For example, Our marketing and
+                    market research activities may uncover data and insights, which we may combine with information
+                    about how visitors use our site to improve our site and your experience on it.</p>
+                </div>
+                <div class="mt-16 pt-16 border-t border-greyscale-200 lg:mt-12 lg:pt-12 md:mt-8 md:pt-8">
+                  <div class="mb-2 text-h6">Contact us:</div>
+                  <div class="mb-2 text-greyscale-400">Email: support(at)finto.co</div>
+                  <div class="mb-8 text-greyscale-400">Address: Flowbase PTY LTD, 4170, Brisbane, Australia</div>
+                  <div class="mb-8 text-greyscale-400">Thank you for your continued support, and we hope our website
+                    remains a valuable resource for you.</div>
+                  <div class="text-greyscale-400">Sincerely, <br />The Finto Team</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+          </div>
+        </div><!-- join-->
+        <div class="py-10">
+          <div class="container-md">
+            <div class="p-20 bg-secondary-300 lg:px-12 md:px-4 md:py-12">
+              <div class="max-w-[50rem] mx-auto text-center xl:max-w-[46rem]">
+                <div class="mb-4 text-h1 text-white xl:text-h2 md:text-h4">Simplifying Payments for Growing Business
+                </div>
+                <div class="mb-10 text-white/70 md:mb-8 md:px-1">Join over 300+ partners and customers already growing
+                  with Finto</div>
+                <div class="flex justify-center space-x-4 md:block md:space-x-0 md:space-y-4">
+                  <a class="btn-primary min-w-[10.6rem] px-5 md:min-w-full" href="sign-up.html">Open an Account</a>
+                  <a class="btn-secondary min-w-[10.6rem] px-5 md:min-w-full" href="contact-us.html">Contact Sales</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- footer-->
+        <div class="mt-auto py-16 md:pt-12 md:pb-6">
+          <div class="container">
+            <div class="flex mb-18 lg:block lg:mb-14 md:mb-8">
+              <a class="block w-23 mr-auto lg:mb-12 md:mb-8" href="index.html"><img class="w-full"
+                  src="img/logo-dark.svg" alt=""></a>
+              <div class="flex w-full max-w-[50rem] 3xl:max-w-[45.625rem] lg:max-w-full md:flex-wrap md:-mt-5">
+                <div class="grow pr-8 text-lg font-medium last:pr-0 md:w-1/2 md:mt-5 md:pr-5">
+                  <a class="inline-block mb-4 text-[#666D80] transition-colors hover:text-primary-100 md:mb-2 md:text-base"
+                    href="features.html">Features</a>
+                  <div class="flex flex-col items-start space-y-3">
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Payment Link</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Recurring Billing</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Invoicing</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Checkout</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base"
+                      href="integrations.html">Integrations</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="pricing.html">Pricing</a>
+                  </div>
+                </div>
+                <div class="grow pr-8 text-lg font-medium last:pr-0 md:w-1/2 md:mt-5 md:pr-5">
+                  <a class="inline-block mb-4 text-[#666D80] transition-colors hover:text-primary-100 md:mb-2 md:text-base"
+                    href="solutions.html">Solutions</a>
+                  <div class="flex flex-col items-start space-y-3">
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">eCommerce</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Finance Automation</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Crypto</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Global Business</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Marketplaces</a>
+                  </div>
+                </div>
+                <div class="grow pr-8 text-lg font-medium last:pr-0 md:w-1/2 md:mt-5 md:pr-5">
+                  <a class="inline-block mb-4 text-[#666D80] transition-colors hover:text-primary-100 md:mb-2 md:text-base"
+                    href="integrations.html">Resources</a>
+                  <div class="flex flex-col items-start space-y-3">
+                    <a class="transition-colors hover:text-primary-100 md:text-base"
+                      href="documentation.html">Tutorials</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="blog.html">Blog</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Community</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="privacy.html">Privacy
+                      Policy</a>
+                  </div>
+                </div>
+                <div class="grow pr-8 text-lg font-medium last:pr-0 md:w-1/2 md:mt-5 md:pr-5">
+                  <a class="inline-block mb-4 text-[#666D80] transition-colors hover:text-primary-100 md:mb-2 md:text-base"
+                    href="about-us.html">About</a>
+                  <div class="flex flex-col items-start space-y-3">
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="#">Company</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="career.html">Careers</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="faq.html">FAQ</a>
+                    <a class="transition-colors hover:text-primary-100 md:text-base" href="contact-us.html">Contact
+                      Us</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center md:block md:pt-8 md:border-t md:border-greyscale-200">
+              <div class="flex items-center text-lg text-[#666D80] md:justify-center md:mb-4">
+                <svg class="w-5 h-5 mr-1 fill-[#666D80]" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M11.992 1.992c5.52 0 10 4.48 10 10s-4.48 10-10 10-10-4.48-10-10 4.48-10 10-10zm0 2c-4.41 0-8 3.59-8 8s3.59 8 8 8 8-3.59 8-8-3.59-8-8-8zm-.15 3.61c1.96 0 3.37 1.21 3.45 3.19h-1.79c-.02-.51-.35-1.6-1.63-1.66-.6.02-1.88.11-1.88 3 0 1.67.55 2.69 1.86 2.73 1.18-.06 1.6-.85 1.63-1.44h1.79c-.03 1.3-1.22 2.95-3.44 2.95-2.91 0-3.84-2.3-3.84-4.24 0-3.14 1.64-4.53 3.85-4.53z" />
+                </svg>
+                <span>2023 Finto. All right reserved</span>
+              </div>
+              <div class="flex space-x-4 md:justify-center">
+                <a class="group" href="https://www.linkedin.com/company/ui8" target="_blank">
+                  <svg class="fill-[#666D80] transition-colors group-hover:fill-primary-100 md:w-5 md:h-5"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path
+                      d="M9.429 8.969h3.714v1.85c.535-1.064 1.907-2.02 3.968-2.02 3.951 0 4.889 2.118 4.889 6.004V22h-4v-6.312c0-2.213-.535-3.461-1.897-3.461-1.889 0-2.674 1.345-2.674 3.46V22h-4V8.969zM2.57 21.83h4V8.799h-4V21.83zM7.143 4.55a2.53 2.53 0 0 1-.753 1.802c-.484.481-1.138.75-1.82.748a2.59 2.59 0 0 1-1.818-.747A2.55 2.55 0 0 1 2 4.55c0-.677.27-1.325.753-1.803S3.89 2 4.571 2s1.336.269 1.819.747a2.54 2.54 0 0 1 .753 1.803z" />
+                  </svg>
+                </a>
+                <a class="group" href="https://twitter.com/ui8" target="_blank">
+                  <svg class="fill-[#666D80] transition-colors group-hover:fill-primary-100 md:w-5 md:h-5"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path
+                      d="M23.356 4.96a9.33 9.33 0 0 1-2.675.733 4.67 4.67 0 0 0 2.048-2.578 9.3 9.3 0 0 1-2.958 1.13 4.66 4.66 0 0 0-5.601-.923 4.66 4.66 0 0 0-2.337 5.173 13.23 13.23 0 0 1-9.602-4.868c-.4.69-.63 1.49-.63 2.342a4.66 4.66 0 0 0 2.072 3.878c-.74-.024-1.463-.223-2.11-.583v.06A4.66 4.66 0 0 0 5.3 13.892c-.686.186-1.406.213-2.104.08a4.66 4.66 0 0 0 4.352 3.234 9.35 9.35 0 0 1-5.786 1.995 9.5 9.5 0 0 1-1.112-.065c2.129 1.369 4.608 2.096 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.402-.014-.602a9.47 9.47 0 0 0 2.323-2.41l.002-.003z" />
+                  </svg>
+                </a>
+                <a class="group" href="https://www.facebook.com/ui8.net/" target="_blank">
+                  <svg class="fill-[#666D80] transition-colors group-hover:fill-primary-100 md:w-5 md:h-5"
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path
+                      d="M2 12.056c0 4.972 3.611 9.106 8.333 9.944v-7.222h-2.5V12h2.5V9.778c0-2.5 1.611-3.888 3.889-3.888.722 0 1.5.111 2.222.222v2.556h-1.277c-1.223 0-1.5.611-1.5 1.389V12h2.667l-.444 2.778h-2.222V22C18.389 21.162 22 17.028 22 12.056 22 6.525 17.5 2 12 2S2 6.525 2 12.056z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+        <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scroll-lock/2.1.2/scroll-lock.min.js"
+      integrity="sha512-MBbICakhGbnckq5iFnAvaoTQwTyZqIEdhXGbzpNvGhkr+ZhjRdaVmJuNCVyZkObp5O/Mlows81qbzLAalgnoIg=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

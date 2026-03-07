@@ -1,0 +1,73 @@
+extends ../layouts/layout
+block content
+    +header
+    <div class="relative flex flex-col min-h-screen pt-22 md:pt-18 overflow-hidden">
+        <div class="relative z-2 flex flex-col grow">
+            // hero
+            <div class="pt-16 pb-24 bg-greyscale-0 md:py-10">
+                <div class="container-md">
+                    <div class="flex items-center -mx-8 2xl:items-start lg:block lg:mx-0">
+                        <form class="w-[calc(50%-4rem)] mx-8 px-16 2xl:px-8 xl:px-0 lg:w-full lg:m-0">
+                            <div class="mb-4 text-h4 md:mb-2 md:text-h6">Contact us</div>
+                            <div class="mb-12 text-[#475467] md:mb-8 md:text-lg">Our friendly team would love to hear from you.</div>
+                            <div class="flex space-x-8 mb-6 md:space-x-3 md:mb-5">
+                                <div class="flex-1">
+                                    <div class="mb-1.5 text-base font-semibold text-greyscale-700">First name</div>
+                                    <div class="relative">
+                                        <input class="w-full h-11 px-3.5 bg-transparent border border-greyscale-100 rounded-lg shadow-[0_0.0625rem_0.125rem_0_rgba(16,24,40,0.05)] text-lg text-greyscale-900 outline-none transition-colors placeholder:text-greyscale-300 focus:!border-primary-300" type="text" name="first-name" placeholder="First name" required />
+                                    </div>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="mb-1.5 text-base font-semibold text-greyscale-700">Last name</div>
+                                    <div class="relative">
+                                        <input class="w-full h-11 px-3.5 bg-transparent border border-greyscale-100 rounded-lg shadow-[0_0.0625rem_0.125rem_0_rgba(16,24,40,0.05)] text-lg text-greyscale-900 outline-none transition-colors placeholder:text-greyscale-300 focus:!border-primary-300" type="text" name="last-name" placeholder="Last name" required />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mb-6 md:mb-5">
+                                <div class="mb-1.5 text-base font-semibold text-greyscale-700">Email</div>
+                                <div class="relative">
+                                    <input class="w-full h-11 px-3.5 bg-transparent border border-greyscale-100 rounded-lg shadow-[0_0.0625rem_0.125rem_0_rgba(16,24,40,0.05)] text-lg text-greyscale-900 outline-none transition-colors placeholder:text-greyscale-300 focus:!border-primary-300" type="email" name="email" placeholder="you@company.com" required />
+                                </div>
+                            </div>
+                            <div class="mb-6 md:mb-5">
+                                <div class="mb-1.5 text-base font-semibold text-greyscale-700">Phone number</div>
+                                <div class="relative">
+                                    <input class="w-full h-11 px-3.5 bg-transparent border border-greyscale-100 rounded-lg shadow-[0_0.0625rem_0.125rem_0_rgba(16,24,40,0.05)] text-lg text-greyscale-900 outline-none transition-colors placeholder:text-greyscale-300 focus:!border-primary-300" type="tel" name="phone" placeholder="+1 (555) 000-0000" required />
+                                </div>
+                            </div>
+                            <div class="mb-6 text-0 md:mb-5">
+                                <div class="mb-1.5 text-base font-semibold text-greyscale-700">Message</div>
+                                <div class="relative">
+                                    <textarea class="w-full h-[8.25rem] px-3.5 py-2.5 bg-transparent border border-greyscale-100 rounded-lg shadow-[0_0.0625rem_0.125rem_0_rgba(16,24,40,0.05)] text-lg text-greyscale-900 outline-none transition-colors placeholder:text-greyscale-300 resize-none focus:!border-primary-300" name="message" placeholder="Leave us a message..." required></textarea>
+                                </div>
+                            </div>
+                            <label class="group relative flex items-start mb-8 md:mb-6 select-none cursor-pointer tap-highlight-color">
+                                <input class="peer absolute top-0 left-0 opacity-0" type="checkbox" />
+                                <span class="relative flex justify-center items-center shrink-0 w-5 h-5 mt-0.5 mr-3 rounded-md border border-greyscale-10 before:absolute before:inset-0 before:rounded-md before:bg-greyscale-0 transition-colors group-hover:border-primary-300 peer-checked:bg-primary-300 peer-checked:border-primary-300 peer-checked:before:bg-transparent">
+                                    <svg class="fill-greyscale-0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                        <path d="M18.564 6.408a.9.9 0 0 1 1.273 1.273l-9.9 9.9a.9.9 0 0 1-1.273 0l-4.5-4.5a.9.9 0 0 1 1.273-1.273L9.3 15.671l9.264-9.263z" />
+                                    </svg>
+                                </span>
+                                <span class="text-lg text-greyscale-400">You agree to our friendly privacy policy.</span>
+                            </label>
+                            <button class="btn-primary btn-md w-full" type="submit">Send Message</button>
+                        </form>
+                        <div class="w-[calc(50%-4rem)] mx-8 lg:hidden">
+                            img(class="w-full" src=require('Images/contact-pic.jpg') alt="")
+                        </div>
+                    </div>
+                </div>
+            </div>
+            include ../includes/join
+            include ../includes/footer
+        </div>
+        <div class="absolute top-0 left-1/2 bottom-0 flex justify-between w-[81rem] -translate-x-1/2 pointer-events-none 3xl:w-[75rem] lxl:left-6 lxl:right-6 lxl:w-auto lxl:translate-x-0 md:left-4.5 md:right-4.5">
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+            <div class="w-0.25 bg-repeat bg-[length:100%_.5rem] opacity-60 bg-gradient-divider"></div>
+        </div>
+    </div>
+    
